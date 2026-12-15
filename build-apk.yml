@@ -1,0 +1,53 @@
+name: Build APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Siapkan proyek Android (Capacitor)
+        run: |
+          mkdir -p www/assets/icons resources
+          cp index.html manifest.json sw.js www/
+          cp icon-512.png www/assets/icons/icon-512.png
+          cp icon-512.png www/assets/icons/icon-192.png
+          convert icon-512.png -resize 1024x1024 resources/icon.png
+          npm init -y > /dev/null
+          npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+          echo '{"appId":"id.kirana.studio","appName":"KIRANA STUDIO","webDir":"www","server":{"androidScheme":"https"}}' > capacitor.config.json
+          npx cap add android
+          npx cap sync android
+
+      - name: Izin mikrofon
+        run: |
+          sed -i 's#<application#<uses-permission android:name="android.permission.RECORD_AUDIO" />\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />\n    <application#' android/app/src/main/AndroidManifest.xml
+
+      - name: Ikon aplikasi (opsional)
+        continue-on-error: true
+        run: npx --yes @capacitor/assets@3 generate --android --iconBackgroundColor '#0B0E14' --iconBackgroundColorDark '#0B0E14'
+
+      - name: Build APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KIRANA-STUDIO-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
