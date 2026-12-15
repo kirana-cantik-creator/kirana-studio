@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0B0E14" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
-  <link rel="icon" href="./assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="icon" href="./icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="description" content="KIRANA STUDIO — Ekosistem Kreatif Multimedia Terpadu Berbasis Progressive Web App (Photo, Video, Audio, Design & Cloud Sync)." />
-  <title>KIRANA STUDIO v2.4.2 — Background Remover & Smart Cutout</title>
+  <title>KIRANA STUDIO v2.4.4 — Background Remover & Smart Cutout</title>
   <!-- Puter.js: AI tanpa API key; pemakaian mengikuti kuota akun pengguna -->
   <script src="https://js.puter.com/v2/" defer></script>
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <style id="tailwind-local">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.\!container{width:100%!important}.container{width:100%}@media (min-width:640px){.\!container{max-width:640px!important}.container{max-width:640px}}@media (min-width:768px){.\!container{max-width:768px!important}.container{max-width:768px}}@media (min-width:1024px){.\!container{max-width:1024px!important}.container{max-width:1024px}}@media (min-width:1280px){.\!container{max-width:1280px!important}.container{max-width:1280px}}@media (min-width:1536px){.\!container{max-width:1536px!important}.container{max-width:1536px}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.bottom-1{bottom:.25rem}.left-1{left:.25rem}.left-1\/2{left:50%}.right-2{right:.5rem}.top-0{top:0}.top-16{top:4rem}.top-2{top:.5rem}.z-30{z-index:30}.z-50{z-index:50}.col-span-2{grid-column:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.ml-2{margin-left:.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-square{aspect-ratio:1/1}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-2{height:.5rem}.h-24{height:6rem}.h-32{height:8rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-72{max-height:18rem}.max-h-80{max-height:20rem}.max-h-\[260px\]{max-height:260px}.max-h-\[340px\]{max-height:340px}.max-h-\[360px\]{max-height:360px}.max-h-\[520px\]{max-height:520px}.max-h-\[65vh\]{max-height:65vh}.min-h-28{min-height:7rem}.min-h-32{min-height:8rem}.min-h-36{min-height:9rem}.min-h-\[240px\]{min-height:240px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-20{width:5rem}.w-24{width:6rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.min-w-\[110px\]{min-width:110px}.min-w-\[120px\]{min-width:120px}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-10{grid-template-columns:repeat(10,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-x{border-left-width:1px;border-right-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-400\/20{border-color:rgba(251,191,36,.2)}.border-amber-500\/30{border-color:rgba(245,158,11,.3)}.border-emerald-400\/20{border-color:rgba(52,211,153,.2)}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-emerald-500\/25{border-color:rgba(16,185,129,.25)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-rose-500\/20{border-color:rgba(244,63,94,.2)}.border-rose-500\/30{border-color:rgba(244,63,94,.3)}.border-rose-500\/40{border-color:rgba(244,63,94,.4)}.border-violet-400{--tw-border-opacity:1;border-color:rgb(167 139 250/var(--tw-border-opacity,1))}.border-violet-400\/20{border-color:rgba(167,139,250,.2)}.border-violet-400\/25{border-color:rgba(167,139,250,.25)}.border-violet-400\/40{border-color:rgba(167,139,250,.4)}.border-violet-500{--tw-border-opacity:1;border-color:rgb(139 92 246/var(--tw-border-opacity,1))}.border-violet-500\/30{border-color:rgba(139,92,246,.3)}.border-violet-500\/40{border-color:rgba(139,92,246,.4)}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/15{border-color:hsla(0,0%,100%,.15)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.border-white\/25{border-color:hsla(0,0%,100%,.25)}.border-white\/5{border-color:hsla(0,0%,100%,.05)}.bg-\[\#05070B\]{--tw-bg-opacity:1;background-color:rgb(5 7 11/var(--tw-bg-opacity,1))}.bg-\[\#090C10\]{--tw-bg-opacity:1;background-color:rgb(9 12 16/var(--tw-bg-opacity,1))}.bg-\[\#0B0E14\]{--tw-bg-opacity:1;background-color:rgb(11 14 20/var(--tw-bg-opacity,1))}.bg-\[\#131822\]{--tw-bg-opacity:1;background-color:rgb(19 24 34/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-500\/15{background-color:rgba(245,158,11,.15)}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-black\/25{background-color:rgba(0,0,0,.25)}.bg-black\/30{background-color:rgba(0,0,0,.3)}.bg-black\/40{background-color:rgba(0,0,0,.4)}.bg-black\/60{background-color:rgba(0,0,0,.6)}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-black\/75{background-color:rgba(0,0,0,.75)}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-emerald-500\/70{background-color:rgba(16,185,129,.7)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-emerald-600\/20{background-color:rgba(5,150,105,.2)}.bg-emerald-950\/95{background-color:rgba(2,44,34,.95)}.bg-pink-500\/20{background-color:rgba(236,72,153,.2)}.bg-rose-500\/10{background-color:rgba(244,63,94,.1)}.bg-rose-500\/15{background-color:rgba(244,63,94,.15)}.bg-rose-500\/20{background-color:rgba(244,63,94,.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-rose-950\/95{background-color:rgba(76,5,25,.95)}.bg-sky-500\/15{background-color:rgba(14,165,233,.15)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900\/95{background-color:rgba(15,23,42,.95)}.bg-transparent{background-color:transparent}.bg-violet-500\/10{background-color:rgba(139,92,246,.1)}.bg-violet-500\/15{background-color:rgba(139,92,246,.15)}.bg-violet-500\/20{background-color:rgba(139,92,246,.2)}.bg-violet-600{--tw-bg-opacity:1;background-color:rgb(124 58 237/var(--tw-bg-opacity,1))}.bg-violet-600\/20{background-color:rgba(124,58,237,.2)}.bg-violet-600\/30{background-color:rgba(124,58,237,.3)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgba(245,158,11,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgba(16,185,129,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-pink-500{--tw-gradient-from:#ec4899 var(--tw-gradient-from-position);--tw-gradient-to:rgba(236,72,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-violet-600{--tw-gradient-from:#7c3aed var(--tw-gradient-from-position);--tw-gradient-to:rgba(124,58,237,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-indigo-600{--tw-gradient-to:#4f46e5 var(--tw-gradient-to-position)}.to-orange-600{--tw-gradient-to:#ea580c var(--tw-gradient-to-position)}.to-rose-600{--tw-gradient-to:#e11d48 var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.pb-1{padding-bottom:.25rem}.pb-24{padding-bottom:6rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-display{font-family:Plus Jakarta Sans,system-ui,sans-serif}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.capitalize{text-transform:capitalize}.leading-6{line-height:1.5rem}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-widest{letter-spacing:.1em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-black{--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-fuchsia-300{--tw-text-opacity:1;color:rgb(240 171 252/var(--tw-text-opacity,1))}.text-pink-200{--tw-text-opacity:1;color:rgb(251 207 232/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-violet-200{--tw-text-opacity:1;color:rgb(221 214 254/var(--tw-text-opacity,1))}.text-violet-300{--tw-text-opacity:1;color:rgb(196 181 253/var(--tw-text-opacity,1))}.text-violet-400{--tw-text-opacity:1;color:rgb(167 139 250/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/75{color:hsla(0,0%,100%,.75)}.text-white\/85{color:hsla(0,0%,100%,.85)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-2xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-violet-600\/20{--tw-shadow-color:rgba(124,58,237,.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-violet-600\/30{--tw-shadow-color:rgba(124,58,237,.3);--tw-shadow:var(--tw-shadow-colored)}.shadow-violet-900\/20{--tw-shadow-color:rgba(76,29,149,.2);--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.outline{outline-style:solid}.blur{--tw-blur:blur(8px)}.blur,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%)}.sepia{--tw-sepia:sepia(100%)}.filter,.sepia{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.backdrop-blur-sm,.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-0{transition-duration:0s}.duration-500{transition-duration:.5s}.duration-700{transition-duration:.7s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.selection\:bg-violet-500\/30 ::-moz-selection{background-color:rgba(139,92,246,.3)}.selection\:bg-violet-500\/30 ::selection{background-color:rgba(139,92,246,.3)}.selection\:bg-violet-500\/30::-moz-selection{background-color:rgba(139,92,246,.3)}.selection\:bg-violet-500\/30::selection{background-color:rgba(139,92,246,.3)}.hover\:border-violet-500\/40:hover{border-color:rgba(139,92,246,.4)}.hover\:bg-violet-500:hover{--tw-bg-opacity:1;background-color:rgb(139 92 246/var(--tw-bg-opacity,1))}.hover\:bg-white\/10:hover{background-color:hsla(0,0%,100%,.1)}.hover\:text-slate-200:hover{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.focus\:border-violet-400:focus{--tw-border-opacity:1;border-color:rgb(167 139 250/var(--tw-border-opacity,1))}.focus\:border-violet-500:focus{--tw-border-opacity:1;border-color:rgb(139 92 246/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95}.active\:scale-95:active,.active\:scale-\[0\.98\]:active{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-\[0\.98\]:active{--tw-scale-x:0.98;--tw-scale-y:0.98}.peer:checked~.peer-checked\:border-violet-500{--tw-border-opacity:1;border-color:rgb(139 92 246/var(--tw-border-opacity,1))}.peer:checked~.peer-checked\:bg-violet-500\/15{background-color:rgba(139,92,246,.15)}</style>
+  <style id="tailwind-local">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.\!container{width:100%!important}.container{width:100%}@media (min-width:640px){.\!container{max-width:640px!important}.container{max-width:640px}}@media (min-width:768px){.\!container{max-width:768px!important}.container{max-width:768px}}@media (min-width:1024px){.\!container{max-width:1024px!important}.container{max-width:1024px}}@media (min-width:1280px){.\!container{max-width:1280px!important}.container{max-width:1280px}}@media (min-width:1536px){.\!container{max-width:1536px!important}.container{max-width:1536px}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.bottom-1{bottom:.25rem}.left-1{left:.25rem}.left-1\/2{left:50%}.right-2{right:.5rem}.top-0{top:0}.top-16{top:4rem}.top-2{top:.5rem}.z-30{z-index:30}.z-50{z-index:50}.col-span-2{grid-column:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.ml-2{margin-left:.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-square{aspect-ratio:1/1}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-2{height:.5rem}.h-24{height:6rem}.h-32{height:8rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-72{max-height:18rem}.max-h-80{max-height:20rem}.max-h-\[260px\]{max-height:260px}.max-h-\[340px\]{max-height:340px}.max-h-\[360px\]{max-height:360px}.max-h-\[520px\]{max-height:520px}.max-h-\[65vh\]{max-height:65vh}.min-h-28{min-height:7rem}.min-h-32{min-height:8rem}.min-h-36{min-height:9rem}.min-h-\[240px\]{min-height:240px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-20{width:5rem}.w-24{width:6rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[72px\]{width:72px}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.min-w-\[110px\]{min-width:110px}.min-w-\[120px\]{min-width:120px}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-pointer{cursor:pointer}.list-decimal{list-style-type:decimal}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-x{border-left-width:1px;border-right-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-400\/20{border-color:rgba(251,191,36,.2)}.border-amber-500\/30{border-color:rgba(245,158,11,.3)}.border-emerald-400\/20{border-color:rgba(52,211,153,.2)}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-emerald-500\/25{border-color:rgba(16,185,129,.25)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-rose-500\/20{border-color:rgba(244,63,94,.2)}.border-rose-500\/30{border-color:rgba(244,63,94,.3)}.border-rose-500\/40{border-color:rgba(244,63,94,.4)}.border-violet-400{--tw-border-opacity:1;border-color:rgb(167 139 250/var(--tw-border-opacity,1))}.border-violet-400\/20{border-color:rgba(167,139,250,.2)}.border-violet-400\/25{border-color:rgba(167,139,250,.25)}.border-violet-400\/40{border-color:rgba(167,139,250,.4)}.border-violet-500{--tw-border-opacity:1;border-color:rgb(139 92 246/var(--tw-border-opacity,1))}.border-violet-500\/30{border-color:rgba(139,92,246,.3)}.border-violet-500\/40{border-color:rgba(139,92,246,.4)}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/15{border-color:hsla(0,0%,100%,.15)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.border-white\/25{border-color:hsla(0,0%,100%,.25)}.border-white\/5{border-color:hsla(0,0%,100%,.05)}.bg-\[\#05070B\]{--tw-bg-opacity:1;background-color:rgb(5 7 11/var(--tw-bg-opacity,1))}.bg-\[\#090C10\]{--tw-bg-opacity:1;background-color:rgb(9 12 16/var(--tw-bg-opacity,1))}.bg-\[\#0B0E14\]{--tw-bg-opacity:1;background-color:rgb(11 14 20/var(--tw-bg-opacity,1))}.bg-\[\#131822\]{--tw-bg-opacity:1;background-color:rgb(19 24 34/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-500\/15{background-color:rgba(245,158,11,.15)}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-black\/25{background-color:rgba(0,0,0,.25)}.bg-black\/30{background-color:rgba(0,0,0,.3)}.bg-black\/40{background-color:rgba(0,0,0,.4)}.bg-black\/60{background-color:rgba(0,0,0,.6)}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-black\/75{background-color:rgba(0,0,0,.75)}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-emerald-500\/70{background-color:rgba(16,185,129,.7)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-emerald-600\/20{background-color:rgba(5,150,105,.2)}.bg-emerald-950\/95{background-color:rgba(2,44,34,.95)}.bg-pink-500\/20{background-color:rgba(236,72,153,.2)}.bg-rose-500\/10{background-color:rgba(244,63,94,.1)}.bg-rose-500\/15{background-color:rgba(244,63,94,.15)}.bg-rose-500\/20{background-color:rgba(244,63,94,.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-rose-950\/95{background-color:rgba(76,5,25,.95)}.bg-sky-500\/15{background-color:rgba(14,165,233,.15)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900\/95{background-color:rgba(15,23,42,.95)}.bg-transparent{background-color:transparent}.bg-violet-500\/10{background-color:rgba(139,92,246,.1)}.bg-violet-500\/15{background-color:rgba(139,92,246,.15)}.bg-violet-500\/20{background-color:rgba(139,92,246,.2)}.bg-violet-600{--tw-bg-opacity:1;background-color:rgb(124 58 237/var(--tw-bg-opacity,1))}.bg-violet-600\/20{background-color:rgba(124,58,237,.2)}.bg-violet-600\/30{background-color:rgba(124,58,237,.3)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgba(245,158,11,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgba(16,185,129,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-pink-500{--tw-gradient-from:#ec4899 var(--tw-gradient-from-position);--tw-gradient-to:rgba(236,72,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-violet-600{--tw-gradient-from:#7c3aed var(--tw-gradient-from-position);--tw-gradient-to:rgba(124,58,237,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-indigo-600{--tw-gradient-to:#4f46e5 var(--tw-gradient-to-position)}.to-orange-600{--tw-gradient-to:#ea580c var(--tw-gradient-to-position)}.to-rose-600{--tw-gradient-to:#e11d48 var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.pb-1{padding-bottom:.25rem}.pb-24{padding-bottom:6rem}.pl-4{padding-left:1rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-display{font-family:Plus Jakarta Sans,system-ui,sans-serif}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.capitalize{text-transform:capitalize}.leading-6{line-height:1.5rem}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-widest{letter-spacing:.1em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-black{--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-fuchsia-300{--tw-text-opacity:1;color:rgb(240 171 252/var(--tw-text-opacity,1))}.text-pink-200{--tw-text-opacity:1;color:rgb(251 207 232/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-violet-200{--tw-text-opacity:1;color:rgb(221 214 254/var(--tw-text-opacity,1))}.text-violet-300{--tw-text-opacity:1;color:rgb(196 181 253/var(--tw-text-opacity,1))}.text-violet-400{--tw-text-opacity:1;color:rgb(167 139 250/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/75{color:hsla(0,0%,100%,.75)}.text-white\/85{color:hsla(0,0%,100%,.85)}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-2xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-violet-600\/20{--tw-shadow-color:rgba(124,58,237,.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-violet-600\/30{--tw-shadow-color:rgba(124,58,237,.3);--tw-shadow:var(--tw-shadow-colored)}.shadow-violet-900\/20{--tw-shadow-color:rgba(76,29,149,.2);--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.outline{outline-style:solid}.blur{--tw-blur:blur(8px)}.blur,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%)}.sepia{--tw-sepia:sepia(100%)}.filter,.sepia{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.backdrop-blur-sm,.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-0{transition-duration:0s}.duration-500{transition-duration:.5s}.duration-700{transition-duration:.7s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.\[scrollbar-width\:none\]{scrollbar-width:none}.selection\:bg-violet-500\/30 ::-moz-selection{background-color:rgba(139,92,246,.3)}.selection\:bg-violet-500\/30 ::selection{background-color:rgba(139,92,246,.3)}.selection\:bg-violet-500\/30::-moz-selection{background-color:rgba(139,92,246,.3)}.selection\:bg-violet-500\/30::selection{background-color:rgba(139,92,246,.3)}.hover\:border-violet-500\/40:hover{border-color:rgba(139,92,246,.4)}.hover\:bg-violet-500:hover{--tw-bg-opacity:1;background-color:rgb(139 92 246/var(--tw-bg-opacity,1))}.hover\:bg-white\/10:hover{background-color:hsla(0,0%,100%,.1)}.hover\:text-slate-200:hover{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.focus\:border-violet-400:focus{--tw-border-opacity:1;border-color:rgb(167 139 250/var(--tw-border-opacity,1))}.focus\:border-violet-500:focus{--tw-border-opacity:1;border-color:rgb(139 92 246/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95}.active\:scale-95:active,.active\:scale-\[0\.98\]:active{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-\[0\.98\]:active{--tw-scale-x:0.98;--tw-scale-y:0.98}.peer:checked~.peer-checked\:border-violet-500{--tw-border-opacity:1;border-color:rgb(139 92 246/var(--tw-border-opacity,1))}.peer:checked~.peer-checked\:bg-violet-500\/15{background-color:rgba(139,92,246,.15)}</style>
   <style>
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body {
@@ -69,11 +69,11 @@
       </svg>
     </div>
     <h1 class="font-display text-2xl font-extrabold tracking-tight text-white">KIRANA STUDIO</h1>
-    <p class="text-xs text-slate-400 mt-1">Studio Multimedia • Template & Preset Center v2.4.2</p>
+    <p class="text-xs text-slate-400 mt-1">Studio Multimedia • Template & Preset Center v2.4.4</p>
     <div class="w-48 h-1.5 bg-slate-800 rounded-full overflow-hidden mt-6">
       <div id="splash-bar" class="h-full brand-gradient rounded-full transition-all duration-700" style="width: 35%"></div>
     </div>
-    <span class="text-[10px] text-slate-500 mt-3">Ketuk layar untuk langsung masuk • v2.4.2</span>
+    <span class="text-[10px] text-slate-500 mt-3">Ketuk layar untuk langsung masuk • v2.4.4</span>
   </div>
 
   <!-- =========================================================
@@ -92,7 +92,7 @@
         <div>
           <div class="flex items-center gap-1.5">
             <span class="font-display font-bold text-sm tracking-tight text-white">KIRANA STUDIO</span>
-            <span class="px-1.5 py-0.5 text-[9px] font-semibold rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">v2.4.2</span>
+            <span class="px-1.5 py-0.5 text-[9px] font-semibold rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">v2.4.4</span>
           </div>
           <p id="header-subtitle" class="text-[11px] text-slate-400">Multimedia Studio & Cloud Sync</p>
         </div>
@@ -112,48 +112,48 @@
     </main>
 
     <!-- Bottom Navigation Bar (Android Style) -->
-    <nav id="bottom-nav" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-lg z-30 glass-panel border-t border-white/10 px-2 py-1.5 grid grid-cols-10 gap-1">
-      <button data-tab="home" onclick="AppRouter.navigate('home')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-violet-400 transition">
+    <nav id="bottom-nav" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-lg z-30 glass-panel border-t border-white/10 px-2 py-1.5 flex overflow-x-auto gap-1 [scrollbar-width:none]">
+      <button data-tab="home" onclick="AppRouter.navigate('home')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-violet-400 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
         <span class="text-[10px] font-semibold">Beranda</span>
       </button>
-      <button data-tab="templates" onclick="AppRouter.navigate('templates')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="templates" onclick="AppRouter.navigate('templates')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"/></svg>
         <span class="text-[10px] font-medium">Template</span>
       </button>
-      <button data-tab="ai" onclick="AppRouter.navigate('ai')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="ai" onclick="AppRouter.navigate('ai')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
         <span class="text-[10px] font-medium">AI Kreatif</span>
       </button>
-      <button data-tab="ai-photo" onclick="AppRouter.navigate('ai-photo')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="ai-photo" onclick="AppRouter.navigate('ai-photo')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h3l2-2h6l2 2h3a2 2 0 012 2v9a2 2 0 01-2 2H4a2 2 0 01-2-2V9a2 2 0 012-2z"/><circle cx="12" cy="13" r="3.5"/></svg>
         <span class="text-[10px] font-medium">Edit AI</span>
       </button>
-      <button data-tab="beauty" onclick="AppRouter.navigate('beauty')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="beauty" onclick="AppRouter.navigate('beauty')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.7 5.2L19 10l-5.3 1.8L12 17l-1.7-5.2L5 10l5.3-1.8L12 3zM19 16l.7 2.2L22 19l-2.3.8L19 22l-.7-2.2L16 19l2.3-.8L19 16z"/></svg>
         <span class="text-[10px] font-medium">Beauty</span>
       </button>
-      <button data-tab="collage" onclick="AppRouter.navigate('collage')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="collage" onclick="AppRouter.navigate('collage')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg>
         <span class="text-[10px] font-medium">Kolase</span>
       </button>
-      <button data-tab="cutout" onclick="AppRouter.navigate('cutout')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="cutout" onclick="AppRouter.navigate('cutout')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4l16 16M4 20L20 4M8 8l-4 4m12-4l4 4M8 16l-4-4m12 4l4-4"/></svg>
         <span class="text-[10px] font-medium">Cutout</span>
       </button>
-      <button data-tab="ai-image" onclick="AppRouter.navigate('ai-image')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="ai-image" onclick="AppRouter.navigate('ai-image')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 21"/></svg>
         <span class="text-[10px] font-medium">AI Gambar</span>
       </button>
-      <button data-tab="projects" onclick="AppRouter.navigate('projects')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="projects" onclick="AppRouter.navigate('projects')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg>
         <span class="text-[10px] font-medium">Proyek</span>
       </button>
-      <button data-tab="cloud" onclick="AppRouter.navigate('cloud')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="cloud" onclick="AppRouter.navigate('cloud')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
-        <span class="text-[10px] font-medium">Cloud Akun</span>
+        <span class="text-[10px] font-medium">Cadangan</span>
       </button>
-      <button data-tab="settings" onclick="AppRouter.navigate('settings')" class="nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
+      <button data-tab="settings" onclick="AppRouter.navigate('settings')" class="nav-btn shrink-0 w-[72px] whitespace-nowrap flex flex-col items-center justify-center py-1.5 rounded-xl text-slate-400 hover:text-slate-200 transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
         <span class="text-[10px] font-medium">Pengaturan</span>
       </button>
@@ -241,7 +241,7 @@
        B. DATA KONFIGURASI, TEMPLATE & FILE PWA
     ---------------------------------------------------------- */
     const KiranaData = {
-      appVersion: '2.4.2',
+      appVersion: '2.4.4',
       studios: [
         { id: 'photo', title: 'Photo Editor', desc: 'Crop, filter, warna, teks, stiker & JPG/PNG', badge: 'Tahap 3', color: 'from-pink-500 to-rose-600', icon: '🖼️' },
         { id: 'video', title: 'Video Editor', desc: 'Multi-track, transisi, keyframe, SRT & MP4', badge: 'Tahap 4-7', color: 'from-violet-600 to-indigo-600', icon: '🎬' },
@@ -276,12 +276,12 @@
         background_color: "#0B0E14",
         theme_color: "#0B0E14",
         icons: [
-          { src: "./assets/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-          { src: "./assets/icons/icon-512.png", sizes: "512x512", type: "image/png" }
+          { src: "./icon-192.png", sizes: "192x192", type: "image/png" },
+          { src: "./icon-512.png", sizes: "512x512", type: "image/png" }
         ]
       }, null, 2),
-      serviceWorkerJs: `const CACHE_NAME = 'kirana-studio-v2.4.2';
-const CORE_ASSETS = ['./', './index.html', './manifest.json', './assets/icons/icon-192.png', './assets/icons/icon-512.png'];
+      serviceWorkerJs: `const CACHE_NAME = 'kirana-studio-v2.4.4';
+const CORE_ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then(async (c) => {
     for (const asset of CORE_ASSETS) {
@@ -2447,62 +2447,167 @@ self.addEventListener('fetch', (e) => {
        I. CLOUD SYNC & AKUN PENGGUNA (TAHAP 9)
     ---------------------------------------------------------- */
     const KiranaCloud = {
-      user: null,
-      config: null,
-
+      cfg: null, auth: null, busy: false, lastSync: null,
+      CH: 700000, CAP: 20 * 1024 * 1024,
       init() {
         try {
-          const savedUser = localStorage.getItem('ks_cloud_user');
-          const savedCfg = localStorage.getItem('ks_firebase_cfg');
-          if (savedUser) this.user = JSON.parse(savedUser);
-          if (savedCfg) this.config = JSON.parse(savedCfg);
+          this.cfg = JSON.parse(localStorage.getItem('ks_firebase_cfg') || 'null');
+          this.auth = JSON.parse(localStorage.getItem('ks_fb_auth') || 'null');
+          this.lastSync = localStorage.getItem('ks_fb_last');
         } catch (e) {}
       },
-
+      parseCfg(raw) {
+        const a = raw.indexOf('{'), b = raw.lastIndexOf('}');
+        if (a < 0 || b < a) throw new Error('x');
+        const t = raw.slice(a, b + 1).replace(/'/g, '"').replace(/([{,]\s*)([A-Za-z_]\w*)\s*:/g, '$1"$2":').replace(/,\s*}/g, '}');
+        return JSON.parse(t);
+      },
       saveConfig() {
-        const raw = document.getElementById('fb-config-input')?.value?.trim();
-        if (!raw) return showToast('Tempel konfigurasi JSON Firebase terlebih dahulu', 'error');
+        const raw = (document.getElementById('fb-config-input') || {}).value || '';
         try {
-          const parsed = JSON.parse(raw);
-          if (!parsed.apiKey || !parsed.projectId) throw new Error('Invalid');
-          this.config = parsed;
-          localStorage.setItem('ks_firebase_cfg', JSON.stringify(parsed));
-          showToast('Konfigurasi klien Firebase disimpan!', 'success');
-          AppRouter.render();
+          const c = this.parseCfg(raw);
+          if (!c.apiKey || !c.projectId) throw new Error('x');
+          if (this.cfg && this.cfg.projectId !== c.projectId) this.logout(true);
+          this.cfg = { apiKey: String(c.apiKey), projectId: String(c.projectId) };
+          localStorage.setItem('ks_firebase_cfg', JSON.stringify(this.cfg));
+          showToast('Konfigurasi Firebase disimpan', 'success');
         } catch (e) {
-          showToast('Format JSON tidak valid (pastikan ada apiKey & projectId)', 'error');
+          showToast('Konfigurasi tidak valid. Salin firebaseConfig dari Firebase Console (harus ada apiKey dan projectId).', 'error');
+          return;
         }
-      },
-
-      loginAccount() {
-        const email = document.getElementById('cloud-email')?.value?.trim();
-        const name = document.getElementById('cloud-name')?.value?.trim() || email?.split('@')[0] || 'Kreator Kirana';
-        if (!email || !email.includes('@')) return showToast('Masukkan alamat email yang valid', 'error');
-        this.user = { uid: 'usr_' + btoa(email).slice(0, 10), email, displayName: name, lastSync: null };
-        localStorage.setItem('ks_cloud_user', JSON.stringify(this.user));
-        showToast(`Selamat datang, ${name}!`, 'success');
         AppRouter.render();
       },
-
-      logout() {
-        this.user = null;
-        localStorage.removeItem('ks_cloud_user');
-        showToast('Anda telah logout. Proyek lokal tetap aman.');
-        AppRouter.render();
+      clearConfig() { this.logout(true); this.cfg = null; localStorage.removeItem('ks_firebase_cfg'); AppRouter.render(); },
+      logout(silent) {
+        this.auth = null; localStorage.removeItem('ks_fb_auth');
+        if (!silent) { showToast('Anda sudah keluar. Proyek lokal tetap aman.'); AppRouter.render(); }
       },
-
-      async syncNow() {
-        if (!this.user) return showToast('Silakan login terlebih dahulu', 'error');
-        const projects = await KiranaDB.getAllProjects();
-        for (const p of projects) {
-          p.syncStatus = 'synced';
-          await KiranaDB.saveProject(p);
+      _text(e) {
+        const m = String((e && e.message) || e || '');
+        const map = [[/EMAIL_EXISTS/, 'Email sudah terdaftar. Gunakan Masuk.'], [/INVALID_LOGIN|INVALID_PASSWORD|EMAIL_NOT_FOUND|INVALID_EMAIL/, 'Email atau password salah.'], [/WEAK_PASSWORD/, 'Password minimal 6 karakter.'], [/OPERATION_NOT_ALLOWED/, 'Metode Email/Password belum diaktifkan di Firebase Console.'], [/API key not valid|API_KEY/i, 'API key tidak valid.'], [/TOO_MANY_ATTEMPTS/, 'Terlalu banyak percobaan. Coba lagi nanti.'], [/permission|PERMISSION_DENIED/i, 'Aturan Firestore menolak akses. Periksa Rules (lihat panduan).'], [/Failed to fetch|NetworkError|Load failed/i, 'Tidak ada koneksi ke Firebase.']];
+        for (const [re, t] of map) if (re.test(m)) return t;
+        return m || 'Terjadi kesalahan.';
+      },
+      async run(label, fn) {
+        if (this.busy) return;
+        this.busy = true; showToast(label);
+        try { await fn(); } catch (e) { showToast(this._text(e), 'error'); } finally { this.busy = false; AppRouter.render(); }
+      },
+      _creds() {
+        const email = ((document.getElementById('fb-email') || {}).value || '').trim();
+        const pass = (document.getElementById('fb-pass') || {}).value || '';
+        if (!email.includes('@')) throw new Error('Masukkan alamat email yang valid');
+        if (pass.length < 6) throw new Error('WEAK_PASSWORD');
+        return { email, pass };
+      },
+      _auth(mode) {
+        return this.run(mode === 'signUp' ? 'Mendaftar…' : 'Masuk…', async () => {
+          const { email, pass } = this._creds();
+          const r = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:${mode}?key=${encodeURIComponent(this.cfg.apiKey)}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, password: pass, returnSecureToken: true }) });
+          const d = await r.json().catch(() => ({}));
+          if (!r.ok) throw new Error((d.error && d.error.message) || 'Gagal');
+          this.auth = { uid: d.localId, email: d.email, idToken: d.idToken, refreshToken: d.refreshToken, exp: Date.now() + (Number(d.expiresIn) - 60) * 1000 };
+          localStorage.setItem('ks_fb_auth', JSON.stringify(this.auth));
+          showToast('Berhasil masuk sebagai ' + d.email, 'success');
+        });
+      },
+      signUp() { return this._auth('signUp'); },
+      signIn() { return this._auth('signInWithPassword'); },
+      async _token() {
+        if (!this.auth) throw new Error('Silakan masuk dulu.');
+        if (Date.now() >= this.auth.exp) {
+          const r = await fetch(`https://securetoken.googleapis.com/v1/token?key=${encodeURIComponent(this.cfg.apiKey)}`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'grant_type=refresh_token&refresh_token=' + encodeURIComponent(this.auth.refreshToken) });
+          const d = await r.json().catch(() => ({}));
+          if (!r.ok) { this.logout(true); throw new Error('Sesi berakhir. Silakan masuk lagi.'); }
+          this.auth.idToken = d.id_token; this.auth.refreshToken = d.refresh_token; this.auth.exp = Date.now() + (Number(d.expires_in) - 60) * 1000;
+          localStorage.setItem('ks_fb_auth', JSON.stringify(this.auth));
         }
-        this.user.lastSync = new Date().toLocaleTimeString('id-ID');
-        localStorage.setItem('ks_cloud_user', JSON.stringify(this.user));
-        AppState.projects = await KiranaDB.getAllProjects();
-        showToast(`${projects.length} proyek berhasil disinkronkan!`, 'success');
-        AppRouter.render();
+        return this.auth.idToken;
+      },
+      async _fs(method, path, body) {
+        const t = await this._token();
+        const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(this.cfg.projectId)}/databases/(default)/documents/users/${encodeURIComponent(this.auth.uid)}${path}`;
+        const r = await fetch(url, { method, headers: { Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+        if (r.status === 404) return null;
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error((d.error && (d.error.message || d.error.status)) || ('Firestore ' + r.status));
+        return d;
+      },
+      async _remote() {
+        const out = new Map(); let token = '';
+        do {
+          const d = await this._fs('GET', '/projects?pageSize=100' + (token ? '&pageToken=' + encodeURIComponent(token) : ''));
+          ((d && d.documents) || []).forEach((doc) => {
+            const f = doc.fields || {};
+            out.set(doc.name.split('/').pop(), { updatedAt: Number((f.updatedAt || {}).integerValue || 0), chunks: Number((f.chunks || {}).integerValue || 0) });
+          });
+          token = (d && d.nextPageToken) || '';
+        } while (token);
+        return out;
+      },
+      _b2d(blob) { return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsDataURL(blob); }); },
+      _split(s) {
+        const out = []; let i = 0;
+        while (i < s.length) { let e = Math.min(i + this.CH, s.length); if (e < s.length && (s.charCodeAt(e - 1) & 0xFC00) === 0xD800) e--; out.push(s.slice(i, e)); i = e; }
+        return out.length ? out : [''];
+      },
+      _done() { this.lastSync = new Date().toLocaleString('id-ID'); try { localStorage.setItem('ks_fb_last', this.lastSync); } catch (e) {} },
+      pushAll() {
+        return this.run('Mengunggah ke cloud…', async () => {
+          const remote = await this._remote();
+          const list = await KiranaDB.getAllProjects();
+          const media = new Map((await KiranaDB.getAllMediaBlobs()).map((m) => [m.id, m]));
+          let up = 0, same = 0; const big = [];
+          for (const p of list) {
+            const r = remote.get(p.id);
+            if (r && r.updatedAt >= (p.updatedAt || 0)) { same++; continue; }
+            const ids = new Set();
+            const walk = (o) => { if (!o || typeof o !== 'object') return; for (const k in o) { const v = o[k]; if (/blobid$/i.test(k) && typeof v === 'string') ids.add(v); else walk(v); } };
+            walk(p.data);
+            const files = [];
+            for (const id of ids) { const m = media.get(id); if (m) files.push({ id, dataUrl: await this._b2d(m.blob), meta: m.meta || {} }); }
+            const payload = JSON.stringify({ v: 1, project: p, media: files });
+            if (payload.length > this.CAP) { big.push(p.name); continue; }
+            const parts = this._split(payload);
+            for (let i = 0; i < parts.length; i++) await this._fs('PATCH', `/chunks/${encodeURIComponent(p.id)}__${i}`, { fields: { data: { stringValue: parts[i] } } });
+            await this._fs('PATCH', `/projects/${encodeURIComponent(p.id)}`, { fields: { name: { stringValue: String(p.name) }, type: { stringValue: String(p.type) }, updatedAt: { integerValue: String(p.updatedAt || 0) }, chunks: { integerValue: String(parts.length) } } });
+            up++;
+          }
+          this._done();
+          showToast(`${up} proyek diunggah, ${same} sudah terbaru` + (big.length ? `, ${big.length} dilewati (lebih dari 20 MB): pakai backup file` : ''), big.length ? 'error' : 'success');
+        });
+      },
+      pullAll() {
+        return this.run('Mengunduh dari cloud…', async () => {
+          const remote = await this._remote();
+          const local = new Map((await KiranaDB.getAllProjects()).map((p) => [p.id, p]));
+          const TYPES = ['photo', 'video', 'audio', 'design'];
+          let got = 0, same = 0, bad = 0;
+          for (const [id, r] of remote) {
+            const l = local.get(id);
+            if (l && (l.updatedAt || 0) >= r.updatedAt) { same++; continue; }
+            if (!/^[\w-]{1,80}$/.test(id) || !r.chunks) { bad++; continue; }
+            let txt = '';
+            for (let i = 0; i < r.chunks; i++) {
+              const d = await this._fs('GET', `/chunks/${encodeURIComponent(id)}__${i}`);
+              if (!d || !d.fields || !d.fields.data) throw new Error('Data cloud untuk satu proyek tidak lengkap. Unggah ulang dari perangkat asal.');
+              txt += d.fields.data.stringValue;
+            }
+            let pack; try { pack = JSON.parse(txt); } catch (e) { bad++; continue; }
+            const p = pack && pack.project;
+            if (!p || p.id !== id || !TYPES.includes(p.type) || !p.data || typeof p.data !== 'object' || Array.isArray(p.data)) { bad++; continue; }
+            for (const m of (pack.media || [])) {
+              if (!m || typeof m.id !== 'string' || typeof m.dataUrl !== 'string' || !m.dataUrl.startsWith('data:')) continue;
+              await KiranaDB.saveBlob(m.id, await (await fetch(m.dataUrl)).blob(), m.meta || {});
+            }
+            p.name = String(p.name || 'Proyek').trim().slice(0, 80) || 'Proyek';
+            await KiranaDB.saveProject(p, true);
+            got++;
+          }
+          AppState.projects = await KiranaDB.getAllProjects();
+          this._done();
+          showToast(`${got} proyek diunduh, ${same} sudah terbaru` + (bad ? `, ${bad} dilewati` : ''), 'success');
+        });
       }
     };
 
@@ -2532,7 +2637,7 @@ self.addEventListener('fetch', (e) => {
     };
 
     /* ---------------------------------------------------------
-       TEMPLATE CENTER v2.4.2 — kategori, pencarian, preset & template pribadi
+       TEMPLATE CENTER v2.4.4 — kategori, pencarian, preset & template pribadi
     ---------------------------------------------------------- */
     let templateCenterCategory = 'Semua';
     let templateCenterQuery = '';
@@ -3511,45 +3616,51 @@ self.addEventListener('fetch', (e) => {
       },
 
       cloud() {
-        const u = KiranaCloud.user;
+        const kc = KiranaCloud, u = kc.auth;
+        const card = 'p-4 rounded-2xl bg-[#131822] border border-white/10 space-y-3';
+        const inp = 'w-full px-3 py-2 rounded-xl bg-[#0B0E14] border border-white/15 text-xs text-white';
+        const btn = 'w-full py-2.5 rounded-xl brand-gradient text-xs font-bold text-white';
+        const ghost = 'px-3 py-2 rounded-xl bg-white/10 text-xs font-semibold text-white';
+        const rules = "rules_version = '2';\nservice cloud.firestore {\n  match /databases/{db}/documents {\n    match /users/{uid}/{document=**} {\n      allow read, write: if request.auth != null && request.auth.uid == uid;\n    }\n  }\n}";
+        const help = `<details class="text-[11px] text-slate-400"><summary class="cursor-pointer text-violet-300 font-semibold">Cara menyiapkan Firebase (gratis)</summary>
+            <ol class="list-decimal pl-4 mt-2 space-y-1">
+              <li>Buka console.firebase.google.com, lalu Add project.</li>
+              <li>Build › Authentication › Get started › Sign-in method › Email/Password › Enable.</li>
+              <li>Build › Firestore Database › Create database. Di tab Rules, tempel aturan di bawah lalu Publish.</li>
+              <li>Project settings (ikon ⚙) › Your apps › Web (&lt;/&gt;), lalu salin firebaseConfig ke kolom di atas.</li>
+            </ol>
+            <pre class="mt-2 p-2 rounded-lg bg-[#0B0E14] overflow-x-auto text-[10px] text-slate-300">${esc(rules)}</pre></details>`;
+        let sync;
+        if (!kc.cfg) sync = `
+              <p class="text-[11px] text-slate-400">Hubungkan ke proyek Firebase milik Anda sendiri. Data proyek disimpan di akun Firestore Anda, bukan di server kami.</p>
+              <textarea id="fb-config-input" rows="4" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}' class="${inp} font-mono text-[11px]"></textarea>
+              <button onclick="KiranaCloud.saveConfig()" class="${btn}">Simpan Konfigurasi</button>${help}`;
+        else if (!u) sync = `
+              <p class="text-[11px] text-slate-400">Terhubung ke proyek: <b class="text-slate-200">${esc(kc.cfg.projectId)}</b>. Buat akun baru atau masuk dengan akun yang sama di perangkat lain.</p>
+              <input id="fb-email" type="email" autocomplete="email" placeholder="Alamat Email" class="${inp}" />
+              <input id="fb-pass" type="password" autocomplete="current-password" placeholder="Password (min. 6 karakter)" class="${inp}" />
+              <div class="grid grid-cols-2 gap-2"><button onclick="KiranaCloud.signIn()" class="${btn}">Masuk</button><button onclick="KiranaCloud.signUp()" class="${ghost}">Daftar</button></div>
+              <button onclick="KiranaCloud.clearConfig()" class="text-[11px] text-slate-500 underline">Ganti konfigurasi Firebase</button>${help}`;
+        else sync = `
+              <div class="flex items-center justify-between"><div><p class="text-sm font-bold text-white">${esc(u.email)}</p><p class="text-[11px] text-slate-400">Proyek Firebase: ${esc(kc.cfg.projectId)}</p></div>
+                <button onclick="KiranaCloud.logout()" class="px-3 py-1.5 rounded-xl bg-rose-500/20 text-rose-300 text-xs font-semibold">Keluar</button></div>
+              <div class="grid grid-cols-2 gap-2"><button onclick="KiranaCloud.pushAll()" class="${btn}">↑ Unggah</button><button onclick="KiranaCloud.pullAll()" class="${ghost}">↓ Unduh</button></div>
+              <p class="text-[11px] text-slate-400">Terakhir: ${esc(kc.lastSync || 'belum pernah')}. Proyek yang lebih baru menang. Proyek di atas 20 MB dilewati, gunakan backup file untuk itu. Menghapus proyek di sini tidak menghapusnya di cloud.</p>`;
         return `
           <div class="space-y-4 fade-in">
-            <div>
-              <h2 class="font-display text-lg font-bold text-white">Akun & Cloud Sync</h2>
-              <p class="text-xs text-slate-400">Sinkronisasi proyek antarperangkat berbasis Firebase.</p>
-            </div>
-
-            ${u ? `
-              <div class="p-4 rounded-2xl bg-[#131822] border border-emerald-500/30 space-y-3">
-                <div class="flex items-center justify-between">
-                  <div>
-                    <p class="text-sm font-bold text-white">${u.displayName}</p>
-                    <p class="text-xs text-slate-400">${u.email}</p>
-                  </div>
-                  <button onclick="KiranaCloud.logout()" class="px-3 py-1.5 rounded-xl bg-rose-500/20 text-rose-300 text-xs font-semibold">Logout</button>
-                </div>
-                <div class="pt-2 border-t border-white/10 flex items-center justify-between text-xs">
-                  <span class="text-slate-400">Sinkronisasi Terakhir: ${u.lastSync || 'Belum pernah'}</span>
-                  <button onclick="KiranaCloud.syncNow()" class="px-3 py-1.5 rounded-xl brand-gradient text-white font-bold">↻ Sinkronkan</button>
-                </div>
+            <div><h2 class="font-display text-lg font-bold text-white">Cadangan & Sinkronisasi</h2>
+              <p class="text-xs text-slate-400">Pilih cara mengamankan proyek. Semua proyek tetap tersimpan di perangkat ini.</p></div>
+            <div class="${card}">
+              <h3 class="text-xs font-bold text-white">1. Cadangan file (tanpa akun)</h3>
+              <p class="text-[11px] text-slate-400">Simpan semua proyek dan media ke satu file JSON. Di aplikasi Android, file keluar lewat menu Bagikan (simpan ke perangkat, Google Drive, WhatsApp, dll).</p>
+              <div class="flex flex-wrap gap-2">
+                <button onclick="exportProjectsJson()" class="${ghost}">Buat backup</button>
+                <button onclick="exportProjectsJson(true)" class="${ghost}">Bagikan ke Drive/aplikasi lain</button>
+                <label class="${ghost} cursor-pointer">Pulihkan dari file<input type="file" accept="application/json,.json" class="hidden" onchange="importProjectsJson(this)" /></label>
               </div>
-            ` : `
-              <div class="p-4 rounded-2xl bg-[#131822] border border-white/10 space-y-3">
-                <h3 class="text-xs font-bold text-white">Masuk / Daftar Akun Kreator</h3>
-                <input id="cloud-name" type="text" placeholder="Nama Tampilan" class="w-full px-3 py-2 rounded-xl bg-[#0B0E14] border border-white/15 text-xs text-white" />
-                <input id="cloud-email" type="email" placeholder="Alamat Email" class="w-full px-3 py-2 rounded-xl bg-[#0B0E14] border border-white/15 text-xs text-white" />
-                <button onclick="KiranaCloud.loginAccount()" class="w-full py-2.5 rounded-xl brand-gradient text-xs font-bold text-white">Masuk & Aktifkan Sync</button>
-              </div>
-            `}
-
-            <div class="p-4 rounded-2xl bg-[#131822] border border-white/10 space-y-2">
-              <h3 class="text-xs font-bold text-white">Konfigurasi Klien Firebase (Opsional)</h3>
-              <p class="text-[11px] text-slate-400">Tidak ada secret key di kode aplikasi. Masukkan JSON konfigurasi publik Firebase Anda di sini untuk menghubungkan backend sendiri.</p>
-              <textarea id="fb-config-input" rows="3" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}' class="w-full p-2.5 rounded-xl bg-[#0B0E14] border border-white/15 text-[11px] font-mono text-slate-200">${KiranaCloud.config ? JSON.stringify(KiranaCloud.config) : ''}</textarea>
-              <button onclick="KiranaCloud.saveConfig()" class="px-3 py-1.5 rounded-xl bg-white/10 text-xs font-semibold text-white">Simpan Konfigurasi</button>
             </div>
-          </div>
-        `;
+            <div class="${card}"><h3 class="text-xs font-bold text-white">2. Sinkronisasi Firebase (backend milik Anda)</h3>${sync}</div>
+          </div>`;
       },
 
       async settings() {
@@ -3668,7 +3779,7 @@ self.addEventListener('fetch', (e) => {
       AppRouter.render();
     }
 
-    async function exportProjectsJson() {
+    async function exportProjectsJson(share) {
       try {
         const list = await KiranaDB.getAllProjects();
         const media = await KiranaDB.getAllMediaBlobs();
@@ -3682,8 +3793,17 @@ self.addEventListener('fetch', (e) => {
           });
           mediaData.push({ id: item.id, dataUrl, meta: item.meta || {} });
         }
-        const backup = { app: 'KIRANA STUDIO', version: '2.4.2', exportedAt: Date.now(), projects: list, media: mediaData };
+        const backup = { app: 'KIRANA STUDIO', version: '2.4.4', exportedAt: Date.now(), projects: list, media: mediaData };
         const blob = new Blob([JSON.stringify(backup)], { type: 'application/json' });
+        const isNative = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
+        if (share && !isNative && navigator.canShare) {
+          const f = new File([blob], `kirana_studio_backup_${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
+          if (navigator.canShare({ files: [f] })) {
+            try { await navigator.share({ files: [f], title: 'Backup KIRANA STUDIO' }); showToast('Backup dibagikan', 'success'); }
+            catch (e) { if (!e || e.name !== 'AbortError') throw e; }
+            return;
+          }
+        }
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
@@ -3758,6 +3878,40 @@ self.addEventListener('fetch', (e) => {
     /* ---------------------------------------------------------
        M. BOOTSTRAP APLIKASI
     ---------------------------------------------------------- */
+    (function nativeDownloads() {
+      const cap = window.Capacitor;
+      if (!cap || !cap.isNativePlatform || !cap.isNativePlatform()) return;
+      const plug = (n) => (cap.Plugins && cap.Plugins[n]) || cap.registerPlugin(n);
+      async function saveFile(url, name) {
+        try {
+          const blob = await (await fetch(url)).blob();
+          const ext = (blob.type.split('/')[1] || 'bin').split(';')[0].replace('jpeg', 'jpg');
+          const fname = String(name || ('kirana-file.' + ext)).replace(/[^\w.\-]+/g, '_');
+          const b64 = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.onerror = () => rej(r.error); r.readAsDataURL(blob); });
+          const w = await plug('Filesystem').writeFile({ path: fname, data: b64, directory: 'CACHE' });
+          await plug('Share').share({ title: fname, files: [w.uri], dialogTitle: 'Simpan atau bagikan file' });
+        } catch (e) {
+          if (!/cancel|dismiss/i.test((e && e.message) || '')) showToast('Gagal menyimpan file: ' + friendlyErr(e), 'error');
+        }
+      }
+      const isData = (u) => /^(blob:|data:)/.test(u || '');
+      const nativeClick = HTMLAnchorElement.prototype.click;
+      HTMLAnchorElement.prototype.click = function () {
+        if (this.hasAttribute('download') && isData(this.href)) { saveFile(this.href, this.download); return; }
+        return nativeClick.apply(this, arguments);
+      };
+      document.addEventListener('click', (ev) => {
+        const a = ev.target.closest && ev.target.closest('a[download]');
+        if (a && isData(a.href)) { ev.preventDefault(); saveFile(a.href, a.download); }
+      }, true);
+      const nativeOpen = window.open;
+      window.open = function (u) { if (isData(u)) { saveFile(u); return null; } return nativeOpen.apply(this, arguments); };
+    })();
+    (function keepActiveTabVisible() {
+      const nav = document.getElementById('bottom-nav'); if (!nav) return;
+      new MutationObserver(() => { const b = nav.querySelector('.nav-btn.text-violet-400'); if (b) b.scrollIntoView({ inline: 'center', block: 'nearest' }); })
+        .observe(nav, { subtree: true, attributes: true, attributeFilter: ['class'] });
+    })();
     const flushSave = () => { if (AppRouter.currentTab === 'workspace') AppState.saveActiveProject(true); };
     document.addEventListener('visibilitychange', () => { if (document.hidden) flushSave(); });
     window.addEventListener('pagehide', flushSave);

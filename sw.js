@@ -1,5 +1,5 @@
-const CACHE_NAME = 'kirana-studio-v2.4.2';
-const CORE_ASSETS = ['./', './index.html', './manifest.json', './assets/icons/icon-192.png', './assets/icons/icon-512.png'];
+const CACHE_NAME = 'kirana-studio-v2.4.4';
+const CORE_ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then(async (c) => {
     for (const asset of CORE_ASSETS) {
