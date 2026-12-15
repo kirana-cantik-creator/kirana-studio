@@ -22,11 +22,10 @@ jobs:
 
       - name: Siapkan proyek Android (Capacitor)
         run: |
-          mkdir -p www/assets/icons resources
+          mkdir -p www/assets/icons
           cp index.html manifest.json sw.js www/
           cp icon-512.png www/assets/icons/icon-512.png
           cp icon-512.png www/assets/icons/icon-192.png
-          convert icon-512.png -resize 1024x1024 resources/icon.png
           npm init -y > /dev/null
           npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           echo '{"appId":"id.kirana.studio","appName":"KIRANA STUDIO","webDir":"www","server":{"androidScheme":"https"}}' > capacitor.config.json
@@ -39,7 +38,11 @@ jobs:
 
       - name: Ikon aplikasi (opsional)
         continue-on-error: true
-        run: npx --yes @capacitor/assets@3 generate --android --iconBackgroundColor '#0B0E14' --iconBackgroundColorDark '#0B0E14'
+        run: |
+          sudo apt-get install -y imagemagick
+          mkdir -p resources
+          convert icon-512.png -resize 1024x1024 resources/icon.png
+          npx --yes @capacitor/assets@3 generate --android --iconBackgroundColor '#0B0E14' --iconBackgroundColorDark '#0B0E14'
 
       - name: Build APK
         run: |
