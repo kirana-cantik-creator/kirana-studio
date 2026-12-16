@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -22,12 +25,10 @@ jobs:
 
       - name: Siapkan proyek Android (Capacitor)
         run: |
-          mkdir -p www/assets/icons
-          cp index.html manifest.json sw.js www/
-          cp icon-512.png www/assets/icons/icon-512.png
-          cp icon-512.png www/assets/icons/icon-192.png
+          mkdir -p www
+          cp index.html manifest.json sw.js icon-192.png icon-512.png www/
           npm init -y > /dev/null
-          npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+          npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6 @capacitor/filesystem@6 @capacitor/share@6
           echo '{"appId":"id.kirana.studio","appName":"KIRANA STUDIO","webDir":"www","server":{"androidScheme":"https"}}' > capacitor.config.json
           npx cap add android
           npx cap sync android
@@ -49,8 +50,28 @@ jobs:
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
+          cd ..
+          mkdir -p out
+          cp android/app/build/outputs/apk/debug/app-debug.apk out/KIRANA-STUDIO-debug.apk
+
+      - name: Tanda tangani dengan kunci tetap
+        continue-on-error: true
+        run: |
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $BT/apksigner sign --ks kirana.p12 --ks-key-alias kirana --ks-pass pass:kirana-studio-2026 --key-pass pass:kirana-studio-2026 --out out/KIRANA-STUDIO.apk out/KIRANA-STUDIO-debug.apk
+          $BT/apksigner verify out/KIRANA-STUDIO.apk
+          rm out/KIRANA-STUDIO-debug.apk
+
+      - name: Terbitkan ke Releases (tautan unduh tetap)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp "$(ls out/*.apk | head -1)" /tmp/KIRANA-STUDIO.apk
+          gh release delete latest --cleanup-tag --yes --repo ${{ github.repository }} || true
+          gh release create latest /tmp/KIRANA-STUDIO.apk --repo ${{ github.repository }} --title "KIRANA STUDIO (terbaru)" --notes "Build otomatis dari commit ${{ github.sha }}" --latest
 
       - uses: actions/upload-artifact@v4
         with:
           name: KIRANA-STUDIO-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: out/
